@@ -1,0 +1,12 @@
+{
+  "values": [
+    "minecraft:grass_block",
+    "minecraft:oak_sapling",
+    "minecraft:acacia_sapling",
+    "minecraft:red_dye",
+    "minecraft:lime_dye",
+    "minecraft:cow_spawn_egg",
+    "minecraft:nether_star",
+    "minecraft:light_gray_stained_glass_pane"
+  ]
+}

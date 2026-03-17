@@ -1,0 +1,11 @@
+# Update slot 13 (cow count display) - display shows #cowcount - 1 (exclude the spawn egg in chest)
+execute in minecraft:overworld positioned -1 66 -2 if score #cowcount cp.cowcount matches 2 run data modify block ~ ~ ~ Items[{Slot:13b}].tag.display.Name set value '{"text":"Cows: 1","color":"gray","italic":false}'
+execute in minecraft:overworld positioned -1 66 -2 if score #cowcount cp.cowcount matches 3 run data modify block ~ ~ ~ Items[{Slot:13b}].tag.display.Name set value '{"text":"Cows: 2","color":"gray","italic":false}'
+execute in minecraft:overworld positioned -1 66 -2 if score #cowcount cp.cowcount matches 4 run data modify block ~ ~ ~ Items[{Slot:13b}].tag.display.Name set value '{"text":"Cows: 3","color":"gray","italic":false}'
+execute in minecraft:overworld positioned -1 66 -2 if score #cowcount cp.cowcount matches 5 run data modify block ~ ~ ~ Items[{Slot:13b}].tag.display.Name set value '{"text":"Cows: 4","color":"gray","italic":false}'
+execute in minecraft:overworld positioned -1 66 -2 if score #cowcount cp.cowcount matches 6 run data modify block ~ ~ ~ Items[{Slot:13b}].tag.display.Name set value '{"text":"Cows: 5","color":"gray","italic":false}'
+execute in minecraft:overworld positioned -1 66 -2 if score #cowcount cp.cowcount matches 7 run data modify block ~ ~ ~ Items[{Slot:13b}].tag.display.Name set value '{"text":"Cows: 6","color":"gray","italic":false}'
+execute in minecraft:overworld positioned -1 66 -2 if score #cowcount cp.cowcount matches 8 run data modify block ~ ~ ~ Items[{Slot:13b}].tag.display.Name set value '{"text":"Cows: 7","color":"gray","italic":false}'
+execute in minecraft:overworld positioned -1 66 -2 if score #cowcount cp.cowcount matches 9 run data modify block ~ ~ ~ Items[{Slot:13b}].tag.display.Name set value '{"text":"Cows: 8","color":"gray","italic":false}'
+execute in minecraft:overworld positioned -1 66 -2 if score #cowcount cp.cowcount matches 10 run data modify block ~ ~ ~ Items[{Slot:13b}].tag.display.Name set value '{"text":"Cows: 9","color":"gray","italic":false}'
+execute in minecraft:overworld positioned -1 66 -2 if score #cowcount cp.cowcount matches 11.. run data modify block ~ ~ ~ Items[{Slot:13b}].tag.display.Name set value '{"text":"Cows: 10+","color":"gray","italic":false}'
